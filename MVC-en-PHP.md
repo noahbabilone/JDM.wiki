@@ -1,8 +1,8 @@
 # Structure MVC:
 Tutoriel complet pour créer un site en MVC :
 
-* http://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/
-* http://readwrite.com/2013/10/02/github-for-beginners-part-2#awesm=~ovu0hcGqdVxIyr
+http://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/
+
 
 ## Modèles:
 
