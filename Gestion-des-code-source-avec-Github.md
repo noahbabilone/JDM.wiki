@@ -30,3 +30,6 @@ Envoi des fichiers au serveur Github: `git push u origin master `
 
 "master": C'est la version que vous allez écrasé.
 
+### Commande de bases
+
+http://mmkmou.blogspot.fr/2011/03/github-creer-un-depot-github.html
