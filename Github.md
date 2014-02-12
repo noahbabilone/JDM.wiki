@@ -2,12 +2,12 @@
 Github c'est un IDE pour gérer le code source de notre site.
 
 ## Tutoriel complet pour l'utilisation du site Github
-Liens vers le tutoriel (sur le site du zéro ou OpenClassRooms) 
+Liens vers le tutoriel complet (sur le site du zéro ou OpenClassRooms) 
 
 http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git
 
 ## Résumé du tuto 
-Un petit résumé pour ceux qui ont la flemme le tutoriel :)
+Un petit résumé pour ceux qui ont la flemme de lire le tutoriel :)
 
 ### Installation et configurer Git
 
