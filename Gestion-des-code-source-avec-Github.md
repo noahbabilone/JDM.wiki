@@ -23,7 +23,7 @@ http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git/
 
   * Mettre à jour votre dossier en récupérant les nouveaux fichiers du dépôt:`git pull`
 
-  * Choisir les fichiers à envoyer: `git commit -a`
+  * Choisir les fichiers à envoyer: `git commit -m "first commit`
    
   * Supprimer les "#" de chaque fichier que vous voulez envoyer et sauvegardez.
 
