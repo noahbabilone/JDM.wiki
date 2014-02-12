@@ -3,6 +3,7 @@ Github c'est un IDE pour gérer le code source de notre site.
 
 ## Tutoriel complet pour l'utilisation du site Github
 Liens vers le tutoriel (sur le site du zéro ou OpenClassRooms) 
+
 http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git
 
 ## Résumé du tuto 
@@ -15,7 +16,7 @@ http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git/
 ### Création du dossier qui va stocker les fichiers du dépôt:
 `git clone https://github.com/noahbabilone/JDM`
 
-### Récupération et envoie des nouveaux fichiers:
+### Récupération et envoi des nouveaux fichiers:
 
   * Placez-vous dans le répertoire de base du code, par exemple :`cd /home/Site/https://github.com/noahbabilone/JDM`
 
