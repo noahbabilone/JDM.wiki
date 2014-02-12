@@ -1,0 +1,31 @@
+# Gestion des données Github
+Github c'est un IDE pour gérer le code source de notre site.
+
+## Tutoriel complet pour l'utilisation du site Github
+Liens vers le tutoriel (sur le site du zéro ou OpenClassRooms) 
+http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git
+
+## Résumé du tuto 
+(Pour ceux qui ont la flemme :)
+
+### Installation et configurer Git
+
+http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git/installer-et-configurer-git
+
+### Création du dossier qui va stocker les fichiers du dépôt:
+`git clone https://github.com/noahbabilone/JDM`
+
+### Récupération et envoie des nouveaux fichiers:
+
+  * Placez-vous dans le répertoire de base du code, par exemple :`cd /home/Site/https://github.com/noahbabilone/JDM`
+
+  * Mettre à jour votre dossier en récupérant les nouveaux fichiers du dépôt:`git pull`
+
+  * Choisir les fichiers à envoyer: `git commit -a`
+   
+  * Supprimer les "#" de chaque fichier que vous voulez envoyer et sauvegardez.
+
+Envoi des fichiers au serveur Github: `git push u origin master `
+
+"master": C'est la version que vous allez écrasé.
+
