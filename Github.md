@@ -7,7 +7,7 @@ Liens vers le tutoriel (sur le site du zéro ou OpenClassRooms)
 http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git
 
 ## Résumé du tuto 
-(Pour ceux qui ont la flemme :)
+Un petit résumé pour ceux qui ont la flemme le tutoriel :)
 
 ### Installation et configurer Git
 
