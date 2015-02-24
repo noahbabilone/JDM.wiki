@@ -31,6 +31,21 @@ Envoi des fichiers au serveur Github: `git push -u origin master `
 
 "master": C'est la version que vous allez écrasé.
 
+
+***
+
+### Creation projet by Yann
+* `git init`
+* `git add README.md` 
+* `git commit -m "first commit"`
+* `git clone https://github.com/noahbabilone/Projet`
+* `git commit -a -m "Nouvelle description de sauvegarde"`
+* `git push -u origin master `
+***
+
+
+
+
 ### Commande de bases
 
 http://mmkmou.blogspot.fr/2011/03/github-creer-un-depot-github.html
