@@ -23,11 +23,11 @@ http://fr.openclassrooms.com/informatique/cours/gerez-vos-codes-source-avec-git/
 
   * Mettre à jour votre dossier en récupérant les nouveaux fichiers du dépôt:`git pull`
 
-  * Choisir les fichiers à envoyer: `git commit -m "first commit"`
+  * Choisir les fichiers à envoyer: `git commit -a -m "Nouvelle description de sauvegarde"`
    
   * Supprimer les "#" de chaque fichier que vous voulez envoyer et sauvegardez.
 
-Envoi des fichiers au serveur Github: `git push u origin master `
+Envoi des fichiers au serveur Github: `git push -u origin master `
 
 "master": C'est la version que vous allez écrasé.
 
